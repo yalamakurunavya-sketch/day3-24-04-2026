@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form>
+        <label>FIRST NAME <span>*</span></label>
+        <input type="text" required>
+        <br>
+        <label>LAST NAME <span>*</span></label>
+        <input type="text" required>
+        <br>
+        <label>DATE OF BIRTH <span>*</span></label>
+        <input type="date">
+        <br>
+        <label>EMAIL ID <span>*</span></label>
+        <input type="email" required>
+        <br>
+        <label>MOBILE NUMBER <span>*</span></label>
+        <input type="number" max="10" required>
+        <br>
+        <label>GENDER <span>*</span></label>
+        <input type="radio">Male
+        <input type="radio">Female
+        <br>
+        <label>ADDRESS</label>
+        <textarea name="message" rows="2" cols="25"></textarea>
+        <br>
+        <label>CITY</label>
+        <input type="text">
+        <br>
+        <label>PINCODE</label>
+        <input type="number">
+        <br>
+        <label>STATE</label>
+        <input type="text">
+        <br>
+        <label>COUNTRY <span>*</span></label>
+        <select required>
+            <option>INDIA</option>
+            <option>USA</option>
+            <option>UK</option>
+            <option>PARIS</option>
+            <option>AUSTRILIA</option>
+        </select>
+        <br>
+        <label>SKILLS <span>*</span></label>
+        <input type="checkbox">JAVA
+        <input type="checkbox">HTML
+        <input type="checkbox">CSS
+        <input type="checkbox">JAVA SCRIPT
+        <input type="checkbox">ADVANCE JAVA
+        <br>
+        <table border="0">
+            <thead>
+                <tr>
+                    <th>QUALIFICATIONS<span>*</span></th>
+                    <th>SL.NO.</th>
+                    <th>EXAMINATION</th>
+                    <th>BOARD</th>
+                    <th>PERCENTAGE</th>
+                    <th>YEAR OF PASSING</th>
+                </tr>
+                <tr>
+                    <td rowspan="4"></td>
+                    <td>1</td>
+                    <td><label>Class X</label></td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td><label>class XII</label></td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td><label>Graduation</label></td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td><label>Masters</label></td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                </tr>
+            </thead>
+        </table>
+        <br>
+        <label>Upload your Resume<span>*</span></label>
+        <input type="file" required>
+        <br> 
+        <button type="submit" class="btn">SUBMIT</button>
+        <button type="reset">RESET</button>
+    </form>
+</body>
+</html>
